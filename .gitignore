@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Generated binaries (build.ps1 / make_logo.py regenerate these)
+build/
+app.ico
+logo.png
+logo-preview.png
+preview.png
+preview-compute.png
+
+# Local editor/OS files
+.vs/
+*.user
+*.suo
+Thumbs.db
