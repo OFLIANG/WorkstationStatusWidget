@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="503token Workstation Status Widget logo">
+  <title>503token 工作站状态提示</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#162a4a"/>
+      <stop offset=".55" stop-color="#0f1b30"/>
+      <stop offset="1" stop-color="#070d1a"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#34d399"/>
+    </linearGradient>
+    <filter id="textShadow" x="-20%" y="-20%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#000000" flood-opacity=".6"/>
+    </filter>
+    <filter id="lampGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect x="13" y="13" width="486" height="486" rx="112" fill="url(#bg)" stroke="url(#rim)" stroke-width="5"/>
+  <text x="256" y="270" text-anchor="middle" font-family="Bahnschrift, 'Segoe UI', 'Microsoft YaHei', sans-serif" font-weight="700" font-size="166" fill="#f8fafc" filter="url(#textShadow)">503</text>
+  <g filter="url(#lampGlow)">
+    <circle cx="207" cy="374" r="15.5" fill="#f59e0b"/>
+    <circle cx="256" cy="374" r="15.5" fill="#10b981"/>
+    <circle cx="305" cy="374" r="15.5" fill="#ef4444"/>
+  </g>
+  <circle cx="201" cy="369" r="5" fill="#ffffff" opacity=".28"/>
+  <circle cx="250" cy="369" r="5" fill="#ffffff" opacity=".28"/>
+  <circle cx="299" cy="369" r="5" fill="#ffffff" opacity=".28"/>
+</svg>
