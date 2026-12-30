@@ -1,12 +1,20 @@
-# 503token 工作站状态提示
+<div align="center">
+  <img src="docs/logo.svg" width="96" height="96" alt="503token 工作站状态提示 logo">
+</div>
 
-一个给 Windows 工作站用的常驻桌面小挂件：用醒目的文字告诉经过电脑前的人，现在能不能关机、能不能动这台机器。
+<h1 align="center">503token 工作站状态提示</h1>
 
-深蓝圆角面板，大号状态文字，三种状态一目了然；默认空闲可关机，点一下按钮即可切换。
+<p align="center">一个给 Windows 工作站用的常驻桌面小挂件：用醒目的文字告诉经过电脑前的人，现在能不能关机、能不能动这台机器。</p>
 
-![界面示意](docs/preview.svg)
+## 三种显示状态
 
-![Logo](docs/logo.svg)
+<table align="center">
+  <tr>
+    <td align="center"><img src="docs/preview-idle.svg" width="250" alt="空闲中或可关机"><br><sub><b>空闲中或可关机</b> · 默认 / 绿色</sub></td>
+    <td align="center"><img src="docs/preview-available.svg" width="250" alt="工作中 - 可用 - 但请勿关机！"><br><sub><b>工作中 · 可用</b> · 琥珀色</sub></td>
+    <td align="center"><img src="docs/preview-locked.svg" width="250" alt="工作中-请勿动！勿关机！"><br><sub><b>工作中 · 勿动</b> · 红色</sub></td>
+  </tr>
+</table>
 
 ## 功能
 
@@ -95,7 +103,7 @@ make_logo.py      Pillow 图标生成脚本
 logo.png          生成的主图
 build.ps1         一键构建脚本
 requirements.txt  Python 依赖
-docs/             README 用的 SVG 资源
+docs/             README 用的 SVG 资源（logo、三种状态示意图）
 ```
 
 ## License
