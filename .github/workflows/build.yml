@@ -1,4 +1,4 @@
-name: Build
+name: Build and Release
 
 on:
   push:
@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   windows-build:
@@ -33,3 +33,19 @@ jobs:
           name: 503token-workstation-status-widget
           path: build/503token-status-widget.exe
           if-no-files-found: error
+
+      - name: Publish GitHub Release
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v1.1.0
+          name: 503token 工作站状态提示 v1.1.0
+          body: |
+            Windows 便携版可执行文件，下载后直接双击运行即可（需要 .NET Framework 4.x）。
+
+            - 三种状态：空闲中或可关机 / 工作中 - 可用 - 但请勿关机！ / 工作中-请勿动！勿关机！
+            - 顶部「置顶显示」「开机自启动」复选框，选择会被保存
+            - 退出确认，防误关
+          files: build/503token-status-widget.exe
+          make_latest: true
+          overwrite_files: true

@@ -6,6 +6,12 @@
 
 <p align="center">一个给 Windows 工作站用的常驻桌面小挂件：用醒目的文字告诉经过电脑前的人，现在能不能关机、能不能动这台机器。</p>
 
+## 下载
+
+**[⬇️ 下载 Windows 可执行文件 503token-status-widget.exe](https://github.com/OFLIANG/WorkstationStatusWidget/releases/latest/download/503token-status-widget.exe)**
+
+单文件便携版，下载后直接双击运行即可（Windows x64，需要 .NET Framework 4.x）。更多版本见 [Releases](https://github.com/OFLIANG/WorkstationStatusWidget/releases)。
+
 ## 三种显示状态
 
 <table align="center">
@@ -74,7 +80,7 @@ $csc = "$env:WINDIR\Microsoft.NET\Framework64\v4.0.30319\csc.exe"
   StatusWidget.cs
 ```
 
-GitHub Actions 会在推送和 PR 时自动构建，并把 exe 作为 artifact 上传（见 `.github/workflows/build.yml`）。
+GitHub Actions 会在推送和 PR 时自动构建，并把 exe 作为 artifact 上传（见 `.github/workflows/build.yml`）；主分支构建完成后还会自动发布到 Releases。
 
 ## Logo
 
